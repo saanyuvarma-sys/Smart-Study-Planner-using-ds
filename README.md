@@ -1,22 +1,13 @@
-# 🗓️ Smart Study Planner Using Data Structures ✨
+# Smart Study Planner Using Data Structures
 
-![Data Structures](https://img.shields.io/badge/Data%20Structures-Planner-C084FC?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Algorithms-Scheduling-FB7185?style=for-the-badge)
+A task scheduling and study management project built around Data Structures and Algorithms for organizing coursework and deadlines.
 
-> *"Main character energy: scheduling all my study sessions in $O(\log n)$ time!"* ✨💅📚
+## Overview
 
-<p align="center">
-  <img src="https://media.giphy.com/media/LSKHkpRJySs5W81D7B/giphy.gif" width="260" alt="DSA Study Planner meme" />
-</p>
+**Smart Study Planner** demonstrates how core data structures can be used to schedule study sessions, track pending tasks, and prioritize upcoming academic deliverables.
 
----
+## Key Concepts
 
-## 🌸 About This Project
-
-**Smart Study Planner (`ds`)** uses **Data Structures and Algorithms** to organize assignments, track subject progress, and schedule study blocks cleanly without last-minute stress.
-
-## ✨ Highlights
-
-- 📌 Priority-based task ordering
-- 🔍 Clean subject & deadline tracking
-- 🧠 Practical Data Structures in action! 🌸
+- Priority-based task ordering
+- Structured subject and deadline management
+- Practical application of Data Structures and Algorithms
