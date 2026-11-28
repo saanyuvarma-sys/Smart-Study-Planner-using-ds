@@ -6,7 +6,7 @@
 > *"When your study plan runs in $O(\log n)$ instead of pure panic:"* 🚀📚
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13rQ7rrTrvZXlm/giphy.gif" width="320" alt="Planning and coding meme" />
+  <img src="https://api.memegen.link/images/drake/Random_sticky_notes/Data_Structures_Study_Planner.png" width="320" alt="Planning and coding meme" />
 </p>
 
 ---
