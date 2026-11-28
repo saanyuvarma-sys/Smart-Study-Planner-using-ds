@@ -1,7 +1,7 @@
-# 🗓️ Smart Study Planner Using Data Structures
+# 🗓️ Smart Study Planner Using Data Structures 🌌
 
-![Data Structures](https://img.shields.io/badge/DSA-Study%20Planner-0369A1?style=flat-square)
-![Algorithms](https://img.shields.io/badge/Algorithms-Task%20Queue-0F766E?style=flat-square)
+![Data Structures](https://img.shields.io/badge/DSA-Study%20Planner-0369A1?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-Task%20Queue-0F766E?style=for-the-badge)
 
 A task scheduling and study management project built around Data Structures and Algorithms for organizing coursework and deadlines.
 
@@ -15,6 +15,8 @@ A task scheduling and study management project built around Data Structures and 
 - Structured subject and deadline management
 - Practical application of Data Structures and Algorithms
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/13rQ7rrTrvZXlm/giphy.gif" width="220" alt="Smart-Study-Planner-using-ds preview" />
+  <img src="https://media.giphy.com/media/13rQ7rrTrvZXlm/giphy.gif" width="240" alt="Smart-Study-Planner-using-ds preview" />
 </p>
