@@ -1,7 +1,7 @@
-# 🗓️ Smart Study Planner Using Data Structures ✨💖
+# 🗓️ Smart Study Planner Using Data Structures ✨
 
-![Data Structures](https://img.shields.io/badge/Data%20Structures-Planner-C084FC?style=for-the-badge)
-![Algorithms](https://img.shields.io/badge/Algorithms-Scheduling-FB7185?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-Planner-0EA5E9?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-Scheduling-2563EB?style=for-the-badge)
 
 > *"Main character energy: scheduling all my study sessions in $O(\log n)$ time!"* ✨💅📚
 
@@ -11,7 +11,7 @@
 
 ---
 
-## 🌸 About This Project
+## 🌿 About This Project
 
 **Smart Study Planner (`ds`)** uses **Data Structures and Algorithms** to organize assignments, track subject progress, and schedule study blocks cleanly without last-minute stress.
 
@@ -19,4 +19,4 @@
 
 - 📌 Priority-based task ordering
 - 🔍 Clean subject & deadline tracking
-- 🧠 Practical Data Structures in action! 🌸
+- 🧠 Practical Data Structures in action! 🌿
