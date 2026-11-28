@@ -6,7 +6,7 @@
 > *"Main character energy: scheduling all my study sessions in $O(\log n)$ time!"* ✨💅📚
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="DSA Study Planner meme" />
+  <img src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif" width="260" alt="DSA Study Planner meme" />
 </p>
 
 ---
