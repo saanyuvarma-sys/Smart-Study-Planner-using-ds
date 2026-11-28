@@ -1,5 +1,8 @@
 # 🗓️ Smart Study Planner Using Data Structures
 
+![Data Structures](https://img.shields.io/badge/DSA-Study%20Planner-0369A1?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-Task%20Queue-0F766E?style=flat-square)
+
 A task scheduling and study management project built around Data Structures and Algorithms for organizing coursework and deadlines.
 
 ## 📌 Overview
