@@ -1,5 +1,8 @@
 # 🗓️ Smart Study Planner Using Data Structures 🌌
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![Data Structures](https://img.shields.io/badge/DSA-Study%20Planner-0369A1?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-Task%20Queue-0F766E?style=for-the-badge)
 
