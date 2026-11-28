@@ -1,4 +1,4 @@
-# Smart Study Planner Using Data Structures
+# 🗓️ Smart Study Planner Using Data Structures
 
 A task scheduling and study management project built around Data Structures and Algorithms for organizing coursework and deadlines.
 
@@ -11,3 +11,7 @@ A task scheduling and study management project built around Data Structures and 
 - Priority-based task ordering
 - Structured subject and deadline management
 - Practical application of Data Structures and Algorithms
+
+<p align="center">
+  <img src="https://media.giphy.com/media/13rQ7rrTrvZXlm/giphy.gif" width="260" alt="Smart-Study-Planner-using-ds preview" />
+</p>
